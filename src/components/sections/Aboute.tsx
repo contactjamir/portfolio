@@ -2,21 +2,22 @@ import React from "react";
 import { motion, easeInOut } from "framer-motion";
 
 const About: React.FC = () => {
-  // ✅ Type-safe float motion
+  // ✅ দ্রুততর float motion (duration কমানো)
   const floatMotion = {
-    y: [0, -10, 0],
-    rotate: [-3, 3, -3],
+    y: [0, -15, 0],
+    rotate: [-4, 4, -4],
     transition: {
-      duration: 6,
+      duration: 3.5, // ⏩ আগে ছিল 6, এখন দ্রুত হবে
       repeat: Infinity,
-      ease: easeInOut, // ✅ এখানে ফাংশন ব্যবহার
+      ease: easeInOut,
     },
   };
 
   return (
     <section
       id="about"
-      className="relative min-h-screen flex flex-col md:flex-row items-center justify-center px-6 md:px-20 py-20 gap-12 overflow-hidden"
+      className="relative min-h-screen flex flex-col md:flex-row items-center justify-center px-6 md:px-20 py-20 gap-20 overflow-hidden"
+      // ⬆️ gap আগের 12 ছিল, এখন 20 করা হয়েছে
     >
       {/* 🌈 Background blob */}
       <motion.div
@@ -26,19 +27,19 @@ const About: React.FC = () => {
           y: [0, -30, 0],
         }}
         transition={{
-          duration: 10,
+          duration: 8, // ⏩ একটু দ্রুত চলবে
           repeat: Infinity,
-          ease: easeInOut, // ✅ ফাংশন ব্যবহার
+          ease: easeInOut,
         }}
       />
 
       {/* 🖼️ Image */}
       <motion.div
-        className="relative w-44 h-44 md:w-52 md:h-52 rounded-xl shadow-2xl overflow-hidden"
+        className="relative w-44 h-44 md:w-56 md:h-56 rounded-xl shadow-2xl overflow-hidden"
         initial={{ opacity: 0, x: -40 }}
         whileInView={{ opacity: 1, x: 0 }}
         viewport={{ once: true }}
-        animate={floatMotion} // ✅ এখন আর কোনো টাইপ এরর হবে না
+        animate={floatMotion} // ✅ দ্রুত নড়াচড়া
       >
         <motion.img
           src="/images/jamirr.jpg"
@@ -53,7 +54,7 @@ const About: React.FC = () => {
           className="absolute inset-0 rounded-xl border border-transparent bg-gradient-to-r from-yellow-400 via-orange-500 to-red-500 opacity-50"
           style={{ mixBlendMode: "overlay" }}
           animate={{ opacity: [0.3, 0.7, 0.3] }}
-          transition={{ duration: 3, repeat: Infinity, ease: easeInOut }}
+          transition={{ duration: 2.5, repeat: Infinity, ease: easeInOut }}
         />
       </motion.div>
 
@@ -72,11 +73,8 @@ const About: React.FC = () => {
         </h2>
 
         <p className="text-gray-700 dark:text-gray-300 text-sm md:text-base leading-relaxed mb-5">
-          I’m{" "}
-          <span className="font-semibold text-orange-500">
-            Jamiruddin Abdullah
-          </span>
-          , a <strong>Frontend Developer</strong> passionate about crafting
+          I’m <span className="font-semibold text-orange-500">Jamiruddin</span>,
+          a <strong>Frontend Developer</strong> passionate about crafting
           modern, fast, and elegant web interfaces that blend design with
           performance.
         </p>

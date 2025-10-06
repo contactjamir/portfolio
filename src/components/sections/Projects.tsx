@@ -6,25 +6,25 @@ import ParticleBackground from "../ParticleBackground"; // 👈 import particles
 
 const projects = [
   {
-    title: "Portfolio Website",
+    title: "My Portfolio Website",
     description:
       "A personal portfolio website built with React, TypeScript, TailwindCSS, and ShadCN UI.",
-    image: "/projects/portfolio.png",
-    link: "https://your-portfolio-link.com",
+    image: "/projects/portfolio.jpg",
+    link: "https://portfolio-seven-coral-91.vercel.app/", // ✅ প্রজেক্ট লিংক
   },
   {
-    title: "E-commerce App",
+    title: "Coming Soon",
     description:
-      "A modern e-commerce web app that allows users to browse and order products easily.",
-    image: "/projects/ecommerce.png",
-    link: "https://your-ecommerce-link.com",
+      "Another exciting project is on the way! Stay tuned for updates.",
+    image: "/projects/coming-soon.png", // চাইলে ফাঁকা placeholder ছবি দিতে পারো
+    link: "#",
   },
   {
-    title: "Task Manager",
+    title: "Coming Soon",
     description:
-      "A productivity app built using React and Firebase to help users manage daily tasks efficiently.",
-    image: "/projects/taskmanager.png",
-    link: "https://your-taskmanager-link.com",
+      "A new creative project will be added here soon. Keep an eye out!",
+    image: "/projects/coming-soon.png",
+    link: "#",
   },
 ];
 

@@ -37,8 +37,9 @@ const Home: React.FC = () => {
         className="flex-1 text-center md:text-left relative z-10"
       >
         <h1 className="text-4xl md:text-6xl font-extrabold mb-4 leading-snug text-gray-900 dark:text-white">
-          Hello, I'm{" "}
-          <span className="bg-gradient-to-r from-yellow-400 via-orange-500 to-red-500 bg-clip-text text-transparent">
+          Hello, <span className="whitespace-nowrap">I'm</span>
+          <br />
+          <span className="bg-gradient-to-r from-yellow-400 via-orange-500 to-red-500 bg-clip-text text-transparent block">
             Jamiruddin
           </span>
         </h1>
